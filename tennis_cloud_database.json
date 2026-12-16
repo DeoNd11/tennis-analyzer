@@ -1,6 +1,6 @@
 {
   "version": "3.2",
-  "updatedAt": "2026-12-16T22:36:33.728Z",
+  "updatedAt": "2026-12-16T22:36:40.172Z",
   "physicsMultiplier": 1.44,
   "rackets": [
     {
@@ -64632,7 +64632,7 @@
         }
       ],
       "racketMap": {
-        "0": "racket_1792446972684"
+        "0": "racket_1794953324305"
       }
     }
   ]
